@@ -1,21 +1,31 @@
-# Mohamad Drwish
+# Hi, I'm Mohamad Drwish
 
-**Software Engineer (final-year)** — systems & tools with a testing & security mindset.  
-I build small, reliable utilities and keep quality high with automation & CI.
+**Final-year B.Sc. Software Engineering student at Kinneret College**
 
-**Focus**
-- Software engineering (Python, C/C++, x86-64 asm)  
-- QA automation (Robot Framework, Selenium, pytest)  
-- Cybersecurity basics (networking, Windows/AD, web & mobile testing, malware reversing)
+I build software with Python and C/C++, with an interest in
+test automation, systems programming, and cybersecurity.
 
-**Toolbox**
-Git, GitHub Actions, Docker (basics)
+I'm looking for junior software development and QA automation opportunities.
 
-**Featured**
-- 👉 `sys-tools-py` — small CLI utilities for files/logs/processes (with tests)
-- 👉 `qa-automation-robot` — UI/API checks (Robot/Selenium & pytest) + CI artifacts
-- 👉 `cyber-notes-labs` — concise security notes & a few practical labs
+## Technical Skills
 
-**Contact**
-LinkedIn:m.drwish141@gmail.com 
-email:m.drwish141@gmail.com
+- **Programming:** Python, C, C++, x86-64 assembly
+- **Testing:** Robot Framework, Selenium, pytest
+- **Tools:** Git, GitHub Actions, Docker basics
+- **Security foundations:** Networking, Windows/Active Directory,
+  web and mobile application testing
+
+## Projects
+
+### [Python System Tools](https://github.com/DaRKoX-ART/sys-tools-py)
+Command-line utilities for working with files, logs, and processes.
+
+### [QA Automation](https://github.com/DaRKoX-ART/qa-automation-robot)
+UI and API testing with Robot Framework, Selenium, and pytest.
+
+### [Cybersecurity Notes & Labs](https://github.com/DaRKoX-ART/cyber-notes-labs)
+Cybersecurity study notes and practical labs.
+
+## Contact
+
+[Email me](mailto:m.drwish141@gmail.com)
